@@ -1,0 +1,26 @@
+CREATE DATABASE IF NOT EXISTS RPS_Skladisce;
+
+CREATE TABLE Vecji_Inventori
+('ID' INT AUTO_INCREMENT PRIMARY KEY,
+'ID_modela' INT, 
+'ID_Strank' INT,
+'Vrsta_AvtoServisne_Opreme' VARCHAR(40),
+'Ime_Modela' VARCHAR(60),
+'Proizvajalec' VARCHAR(60),
+'Datum_ Vnosa' DATE,
+'Cena_Nakupa(€)' FLOAT,
+'Predvidena_Cena_Prodaje(€)' FLOAT,
+'Profit(€)' FLOAT ,
+'Opomba' TEXT );
+
+CREATE TABLE Rezervni_deli
+('ID_Rezervnega_Dela' INT,
+'ID_modela' INT,
+'Vrsta_Dela' VARCHAR(50),
+'Količina' INT);
+
+CREATE TABLE Stranke
+('ID_Stranke' INT AUTO_INCREMENT PRIMARY KEY,
+'Ime_Stranke' VARCHAR(60),
+'Naslov_Stranke' VARCHAR(80),
+'St_Artiklov' INT);
